@@ -15,7 +15,7 @@ COPY web/src/ ./src/
 RUN npm run build:ci
 
 
-FROM gradle:jdk25@sha256:18eb699bf90701dbf9eca8e8fcf54dffc5ecb173026e4ce07947729a74c8cfb6 AS server-build
+FROM gradle:jdk25@sha256:5ba18724dc18ee52d75594e4e90ae46f493fc301c1c0206e9ae4a430028ab657 AS server-build
 
 # CVE-2026-114938: mitigate until this Gradle image ships a fixed JVM.
 ENV JAVA_TOOL_OPTIONS=-XX:-UseBASE64Intrinsics
