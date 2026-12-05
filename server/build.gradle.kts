@@ -47,7 +47,7 @@ dependencies {
     implementation("ch.qos.logback.access:logback-access-common:2.0.16")
     implementation("net.logstash.logback:logstash-logback-encoder:9.0")
     implementation("ch.qos.logback.access:logback-access-tomcat:2.0.16")
-    implementation("org.jetbrains.kotlin:kotlin-reflect:2.4.21")
+    implementation("org.jetbrains.kotlin:kotlin-reflect:2.5.0")
     implementation("org.jsoup:jsoup:1.24.1")
     implementation("software.amazon.awssdk:cloudwatchlogs:2.59.15")
     implementation("software.amazon.awssdk:s3:2.59.15")
