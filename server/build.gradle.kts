@@ -27,7 +27,7 @@ dependencyLocking {
     lockAllConfigurations()
 }
 
-val tomcatVersion = "11.0.29"
+val tomcatVersion = "11.0.30"
 
 dependencies {
     implementation(platform("org.springframework.boot:spring-boot-dependencies:4.1.1"))
