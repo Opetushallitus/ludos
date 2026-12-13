@@ -54,7 +54,7 @@ dependencies {
     implementation("software.amazon.awssdk:sso:2.60.3")
     implementation("software.amazon.awssdk:ssooidc:2.60.3")
     implementation("org.springframework.security:spring-security-cas")
-    implementation("com.nimbusds:nimbus-jose-jwt:10.11")
+    implementation("com.nimbusds:nimbus-jose-jwt:10.11.1")
     implementation("ch.qos.logback:logback-classic")
     implementation("ch.qos.logback:logback-core")
     implementation("org.apache.tomcat.embed:tomcat-embed-core:$tomcatVersion")
