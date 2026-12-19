@@ -40,7 +40,7 @@
     "react-dom": "18.3.1",
     "react-hook-form": "7.93.0",
     "react-i18next": "17.1.13",
-    "react-router-dom": "7.18.7",
+    "react-router-dom": "7.18.8",
     "react-select": "5.10.2",
     "tailwind-merge": "3.7.3",
     "typescript-cookie": "1.0.6",
