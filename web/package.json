@@ -12,7 +12,7 @@
     "lint:fix": "biome check --write"
   },
   "dependencies": {
-    "@hookform/resolvers": "7.0.22",
+    "@hookform/resolvers": "7.0.23",
     "@tanstack/react-query": "5.108.9",
     "@tiptap/core": "3.35.3",
     "@tiptap/extension-blockquote": "3.35.3",
