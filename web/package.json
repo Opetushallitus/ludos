@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "7.0.33",
-    "@tanstack/react-query": "5.108.11",
+    "@tanstack/react-query": "5.109.0",
     "@tiptap/core": "3.35.3",
     "@tiptap/extension-blockquote": "3.35.3",
     "@tiptap/extension-bold": "3.35.3",
