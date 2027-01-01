@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "@aws-sdk/client-ecs": "3.1198.0",
-    "tsx": "4.23.17"
+    "tsx": "4.23.18"
   }
 }
